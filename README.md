@@ -1,12 +1,24 @@
 # AI-Based Career Recommendation System
 
-## Description
-This project recommends career paths based on user skills using machine learning.
+## Overview
+A machine learning–based application that recommends suitable career paths based on a user's skills and interests.
+
+## Features
+- Skill-based career recommendations
+- Uses K-Nearest Neighbors (KNN) algorithm
+- Clean and modular Python code
+- Git version control with meaningful commits
 
 ## Tech Stack
 - Python
-- Pandas
+- Pandas, NumPy
 - Scikit-learn
+- Git & GitHub
+
+## How It Works
+1. User inputs skill values
+2. Model compares input with predefined career profiles
+3. Top matching careers are returned
 
 ## How to Run
 pip install -r requirements.txt  
