@@ -26,3 +26,10 @@ python app.py
 
 ## Output
 The system displays top career recommendations based on skills.
+
+## What I Learned
+- Structuring a Python project using modules
+- Handling file paths safely across environments
+- Using Git for version control
+- Translating a real-world problem into backend logic
+
